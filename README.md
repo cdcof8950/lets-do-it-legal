@@ -14,13 +14,3 @@ Twilio A2P 10DLC campaign review.
 
 Open `index.html` directly in a browser, or serve this folder with any static
 file server.
-
-## GitHub Pages
-
-Expected public URLs after publishing from the `main` branch root:
-
-- `https://cdcof8950.github.io/lets-do-it-legal/privacy/`
-- `https://cdcof8950.github.io/lets-do-it-legal/terms/`
-
-Before submitting to Twilio, open both URLs in a private or incognito browser
-window and confirm they load directly without login.
