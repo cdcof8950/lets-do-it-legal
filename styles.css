@@ -147,6 +147,47 @@ p {
   font-size: 1rem;
 }
 
+.legal-content ol,
+.legal-content ul {
+  margin: 0 0 18px;
+  padding-left: 1.4rem;
+}
+
+.legal-content blockquote {
+  margin: 0 0 22px;
+  padding: 18px 20px;
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: #f5fbfa;
+}
+
+.legal-content blockquote p {
+  margin: 0;
+}
+
+.notice-list li + li {
+  margin-top: 8px;
+}
+
+.screenshot {
+  margin: 20px 0 30px;
+}
+
+.screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #eef6ef;
+}
+
+.screenshot figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .updated {
   margin: 16px 0 28px;
   color: var(--muted);
