@@ -1,6 +1,6 @@
-# Lets Do It Legal Pages
+# Let's Do It Legal Pages
 
-Static public legal pages for Lets Do It, intended for GitHub Pages hosting and
+Static public legal pages for Let's Do It, intended for GitHub Pages hosting and
 Twilio A2P 10DLC campaign review.
 
 ## Pages
